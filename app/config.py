@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-class Settings:
+class settings:
     GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
     QDRANT_URL = os.getenv("QDRANT_CLUSTER_ENDPOINT")
